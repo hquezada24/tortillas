@@ -29,7 +29,7 @@
     "**/*.mts",
     "**/*.ts",
     "**/*.tsx"
-  ],
+, "src/lib/apiRequest.js"  ],
   "exclude": [
     "node_modules",
     "coverage",

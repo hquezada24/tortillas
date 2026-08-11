@@ -5,8 +5,8 @@ const CONFIG = {
   subtagline:
     "Made by hand with simple, fresh ingredients. No preservatives, no shortcuts — just flour, lard, water, and love.",
   // ↓ Replace with your actual WhatsApp number (country code + number, no + or spaces)
-  whatsappNumber: "1XXXXXXXXXX",
-  serviceArea: "Dallas–Fort Worth Metroplex",
+  whatsappNumber: "9034019427",
+  serviceArea: "Lamar–Fannin counties",
   deliveryRadius: "10 miles",
   pricing: [
     { label: "1 Dozen", price: "$7", count: 12, popular: false },

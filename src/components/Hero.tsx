@@ -38,7 +38,7 @@ const Hero: React.FC = () => (
             {CONFIG.tagline},
             <br />
             <em className="text-[#C4854A] not-italic">
-              {CONFIG.taglineAccent}hhhh
+              {CONFIG.taglineAccent}
             </em>
           </motion.h1>
 
